@@ -45,7 +45,7 @@ _'왜 동화인가?'_
 <br>
 <br>
 
-<center><img src="https://user-images.githubusercontent.com/55124037/163714169-b303b8bf-e101-438c-98e2-5114b924aa22.png" width= 60% height= auto></center>
+<center><img src="https://user-images.githubusercontent.com/55124037/163768644-8aa3038d-6fb0-40e6-8f45-632d24e66428.png" width= 80% height= auto></center>
 
 
 <br>
@@ -85,8 +85,8 @@ _'왜 동화인가?'_
 ## User Interface
 > interface 예상
 
-<center><img src="https://user-images.githubusercontent.com/55124037/163715562-b428b988-729d-4dbf-9e8a-764ca38c5550.png" width= 60% height= auto></cent>
-<center><img src="https://user-images.githubusercontent.com/55124037/163715570-f3672e54-a327-4ae7-8fb8-081999ef95e9.png" width= 60% height= auto></cent
+<center><img src="https://user-images.githubusercontent.com/55124037/163715562-b428b988-729d-4dbf-9e8a-764ca38c5550.png" width= 55% height= auto></cent>
+<center><img src="https://user-images.githubusercontent.com/55124037/163715570-f3672e54-a327-4ae7-8fb8-081999ef95e9.png" width= 55% height= auto></cent
 
 <br>
 <br>
