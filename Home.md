@@ -53,8 +53,7 @@ _'왜 동화인가?'_
 
 
 ## Model
-> 활용 모델에 대한 설명
-활용한 모델은 Tacotron2와 Wavenet모델을 사용해서 TTS(Text to Speech)를 구성
+> 활용한 모델은 Tacotron2와 Wavenet모델을 사용해서 TTS(Text to Speech)를 구성
 
 ### Multi-Speaker Tacotron2
 입력: 텍스트 / 출력: 음성 데이터와 멜스펙트로그램<br>
@@ -72,7 +71,9 @@ tacotron2의 구조는 세부적으로 4단계로 구성된다.<br>
 3. 어텐션(Attention): 인코더와 디코더 중간에 위치하며, 문장의 어느 부분에 집중할 것인지 결정하는 단계<br>
 4. 보코더(Vocoder): 멜스펙트로그램으로부터 음성을 생성하는 단계<br>
 <br>
-추가적으로 하나의 모델을 통해 다중 화자를 지원하기위해 인코더와 디코더 연산 중간에 Speaker Embedding 값이 들어가게 됨
+추가적으로 하나의 모델을 통해 다중 화자를 지원하기위해 인코더와 디코더 연산 중간에 Speaker Embedding 값이 들어가고<br>
+화자별로 인코더와 디코더에서 각기 다른 연산이 이루어지게 됨<br>
+<br>
 <br>
 
 #### 학습
@@ -83,6 +84,10 @@ Total loss = BCE + MSE<br>
 
 위에서 발생한 Total loss를 줄여나가는 방식으로 모델을 학습<br>
 <br>
+
+### WaveNet
+
+
 
 ## Backend
 > backend 설명
