@@ -54,15 +54,35 @@ _'왜 동화인가?'_
 
 ## Model
 > 활용 모델에 대한 설명
+활용한 모델은 Tacotron2와 Wavenet모델을 사용해서 TTS(Text to Speech)를 구성
 
+### Multi-Speaker Tacotron2
+입력: 텍스트 / 출력: 음성 데이터와 멜스펙트로그램<br>
+최초 입력 텍스트에 대해 문자단위로 임베딩을 진행해주는데, 이 때 초성 자음과 종성 자음은 반드시 구분해주어야 함<br>
 <br>
+
 <center><img src="https://user-images.githubusercontent.com/83870423/164704769-5d419afc-9620-4e30-93c1-8cc5a730af22.png" width = 80% height = auto></center>
 
 <br>
 
+#### 세부구조
+tacotron2의 구조는 세부적으로 4단계로 구성된다.<br>
+1. 인코더(Encoder): 입력된 문자들로부터 특징을 추출하는 단계<br>
+2. 디코더(Decoder): 추출된 context vector로 부터 음성을 만들어내는데 사용되는 멜스펙트로그램과 음성생성 종료확률 생성하는 단계<br>
+3. 어텐션(Attention): 인코더와 디코더 중간에 위치하며, 문장의 어느 부분에 집중할 것인지 결정하는 단계<br>
+4. 보코더(Vocoder): 멜스펙트로그램으로부터 음성을 생성하는 단계<br>
 <br>
+추가적으로 하나의 모델을 통해 다중 화자를 지원하기위해 인코더와 디코더 연산 중간에 Speaker Embedding 값이 들어가게 됨
 <br>
 
+#### 학습
+Total loss = BCE + MSE<br>
+1. MSE(Mean Squared Error): Tacotron 모델에서 생성된 멜스펙트로그램과 실제 멜스펙트로그램의 차이
+2. BCE(Binary Cross Entropy): Tacotron에서 예측한 종료 확률과 실제 종료여부와 차이<br>
+<br>
+
+위에서 발생한 Total loss를 줄여나가는 방식으로 모델을 학습<br>
+<br>
 
 ## Backend
 > backend 설명
