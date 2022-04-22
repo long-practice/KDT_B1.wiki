@@ -56,6 +56,8 @@ _'왜 동화인가?'_
 > 활용 모델에 대한 설명
 
 <br>
+<center><img src="https://user-images.githubusercontent.com/83870423/164704769-5d419afc-9620-4e30-93c1-8cc5a730af22.png" width = 80% height = auto></center>
+
 <br>
 
 <br>
