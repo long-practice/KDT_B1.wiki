@@ -86,8 +86,49 @@ Total loss = BCE + MSE<br>
 <br>
 
 ### WaveNet
+입력: 멜스펙트로그램 / 출력: 음성 데이터
+보코더의 한 종류로 멜스펙트로그램을 조건으로 음성을 생성하는 모델<br>
+음성이 등장 확률을 학습하는 확률론적 모델<br>
+<br>
 
+<img src="https://user-images.githubusercontent.com/83870423/164740839-0fae6a8b-03f8-491e-b589-ae44118e55fe.png" width = 80% height = auto>
 
+<br>
+
+#### 세부구조
+전반적인 WaveNet의 구성은 30개의 Residual Block으로 구성<br>
+각각의 Residual Block은 1. Dilated Causal Convolution과 2. Gated Activation Units로 구성<br>
+<br>
+  1. Dilated Causal Convolution
+  과거의 음성정보들을 이용해 현재 시점의 정보를 생성<br>
+    - Causal Convolution: 시간 순서를 고려하여 과거 정보만을 접근하여 정보를 추출<br>
+    - Dilated Convolution: 추출 간격을 조절하여 Layer를 적게 쌓아도 더 넓은 수용범위를 갖음<br>
+    <br>
+    아래 그림처럼 Dilation을 주게 되면 Layer를 많이 쌓지 않아도 넓은 수용범위를 가질 수 있음
+
+  <img src="https://user-images.githubusercontent.com/83870423/164741018-c3edff35-e08b-4f95-9a69-c1ad9281eff2.png" width = 80% height = auto>
+
+<br>
+<br>
+<br>
+
+  2. Gated Activation Units
+  Dilated Convolution에서 생성된 정보를 다음 Layer에 얼마나 전달할지 결정(LSTM의 망각게이트와 유사)<br>
+    - filter 경로: Dilated Conv에서 생성된 정보를 가공<br>
+    - gate 경로: filter 경로에서 가공된 정보를 다음 Layer에 얼마나 전달할 지 결정<br>
+    <br>
+    각각의 경로에서 연산된 값들이 element-wise 연산을 거치면 출력 벡터가 계산이 됨<br>
+<br>
+각각의 Residual Block에서 convolution과 gate를 통과하여 생성된 벡터는 Skip Connection으로 입력과 연결<br>
+최종적으로 Softmax distribution을 형성하여 output을 생성<br>
+<br>
+Softmax를 적용할 때에는 16bit의 음성데이터를 그대로 사용할 경우 65,536차원의 출력벡터가 필요<br>
+이대로 Softmax distribution을 연산할 경우 연산량이 너무 많기 때문에 8bit양자화 샘플을 사용<br>
+<br>
+
+최종 출력되는 벡터는 256차원의 벡터로 이 벡터에 의해 t시점에서의 출력이 결정<br>
+따라서 65,536개의 연속적인 값이 아닌 256개의 이산적인 값(양자화)들 중 아웃풋으로 어떤 값이 분류될 지 확률을 계산<br>
+<br>
 
 ## Backend
 > backend 설명
