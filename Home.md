@@ -1,5 +1,5 @@
 # KDT_B1 wiki
-머찐 동화 읽어 주는 AI(프로젝트명 미정)
+머찐 동화책 읽어주는 머찌니
 
 <br>
 <br>
@@ -11,7 +11,7 @@
 <br>
 <br>
 
-- _(프로젝트명 미정)_ 프로젝트는 디지털 컨텐츠에 익숙해진 아이들에게 독서를 권장하기 위해 시작된 프로젝트입니다.   
+- 머찐 동화책 읽어주는 머찌니 프로젝트는 디지털 컨텐츠에 익숙해진 아이들에게 독서를 권장하기 위해 시작된 프로젝트입니다.   
 기술의 발달로 태어나면서 스마트폰과 태블릿에 익숙해진 아이들은 더 이상 종이 책을 찾지 않습니다.   
 독서가 부족한 상황이 지속되며 자연히 어휘력은 떨어지고 이러한 현상은 사회적인 문제로 거론되고 있습니다.   
 
@@ -34,18 +34,18 @@ _'왜 동화인가?'_
 <br>
 
 
-## 아키텍쳐
+## Architecture
 > 서비스 사이클
 
 <br>
 <br>
 
-- 저희 (프로젝트명) 은/는 다음과 같은 구조로 구성 되어 있습니다. 
+- 저희 머찐 동화책 읽어주는 머찌니 는 다음과 같은 구조로 구성 되어 있습니다. 
 
 <br>
 <br>
 
-<center><img src="https://user-images.githubusercontent.com/55124037/163768644-8aa3038d-6fb0-40e6-8f45-632d24e66428.png" width= 80% height= auto></center>
+<center><img src="https://user-images.githubusercontent.com/55124037/165063482-5a43d2d1-58bf-416c-aa21-a3da4163cba5.png" width= 80% height= auto></center>
 
 
 <br>
@@ -146,8 +146,8 @@ Softmax를 적용할 때에는 16bit의 음성데이터를 그대로 사용할 �
 <br>
 
 
-## API
-> api
+## Data base
+> Data base 구조
 
 <br>
 <br>
@@ -157,7 +157,7 @@ Softmax를 적용할 때에는 16bit의 음성데이터를 그대로 사용할 �
 
 
 ## User Interface
-> interface 예상
+> interface 화면 예시
 
 <center><img src="https://user-images.githubusercontent.com/55124037/163715562-b428b988-729d-4dbf-9e8a-764ca38c5550.png" width= 55% height= auto></cent>
 <center><img src="https://user-images.githubusercontent.com/55124037/163715570-f3672e54-a327-4ae7-8fb8-081999ef95e9.png" width= 55% height= auto></cent
