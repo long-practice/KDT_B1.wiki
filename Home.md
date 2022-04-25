@@ -45,7 +45,7 @@ _'왜 동화인가?'_
 <br>
 <br>
 
-<center><img src="https://user-images.githubusercontent.com/55124037/165063482-5a43d2d1-58bf-416c-aa21-a3da4163cba5.png" width= 80% height= auto></center>
+<center><img src="https://user-images.githubusercontent.com/55124037/165063781-5a92f1a9-23ee-4f64-b7b9-490b36289f66.png" width= 80% height= auto></center>
 
 
 <br>
