@@ -136,18 +136,16 @@ Softmax를 적용할 때에는 16bit의 음성데이터를 그대로 사용할 �
 <br>
 <br>
 
-## Backend
-> backend 설명
-
-<br>
-<br>
-
-<br>
-<br>
-
 
 ## Data base
 > Data base 구조
+
+#### DB 내 ERD   
+- Titles와 Contents는 1:n 관계로 설계
+- 제목 table로 동화 목록을 표현하고, 내용 table로 해당 동화 내용과 음성을 표현
+
+
+<center><img src="https://user-images.githubusercontent.com/55124037/166873379-58f85a12-1114-4dd4-b03d-12f6daa4f58d.png" width= 55% height= auto></center>
 
 <br>
 <br>
