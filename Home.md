@@ -159,8 +159,9 @@ Softmax를 적용할 때에는 16bit의 음성데이터를 그대로 사용할 �
 ## User Interface
 > interface 화면 예시
 
-<center><img src="https://user-images.githubusercontent.com/55124037/163715562-b428b988-729d-4dbf-9e8a-764ca38c5550.png" width= 55% height= auto></cent>
-<center><img src="https://user-images.githubusercontent.com/55124037/163715570-f3672e54-a327-4ae7-8fb8-081999ef95e9.png" width= 55% height= auto></cent
+<center><img src="https://user-images.githubusercontent.com/55124037/166873046-5cb7fa88-4879-4867-8959-637646f566c2.png" width= 55% height= auto></center>
+<center><img src="https://user-images.githubusercontent.com/55124037/166873080-054ffbf9-bf67-4531-8988-cad1b9f73428.png" width= 55% height= auto></center>
+<center><img src="https://user-images.githubusercontent.com/55124037/166873107-4532e34d-592e-48bd-8ca8-39b49e6d6b10.png" width= 55% height= auto></center>
 
 <br>
 <br>
